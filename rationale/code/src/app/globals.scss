@@ -1,0 +1,172 @@
+/* globals.scss — custom styles only. Bootstrap CSS is imported as pre-built in layout.tsx */
+
+/* Premium styling */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #fcfbfa;
+  color: #1e293b;
+  font-family: 'Outfit', 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  overflow-x: hidden;
+}
+
+
+.hover-gold {
+  transition: color 0.25s ease;
+  &:hover {
+    color: #c5a880 !important;
+  }
+}
+
+// Glassmorphism effect
+.glass-header {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+// Hover micro-animations
+.btn-gold {
+  background-color: #c5a880;
+  color: #fff;
+  border: 1px solid #c5a880;
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+  font-weight: 500;
+  
+  &:hover {
+    background-color: #b0936b;
+    border-color: #b0936b;
+    color: #fff;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(197, 168, 128, 0.2);
+  }
+}
+
+.product-card {
+  border: none;
+  border-radius: 12px;
+  background: #ffffff;
+  overflow: hidden;
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+  
+  &:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 16px 32px rgba(0, 0, 0, 0.06);
+  }
+}
+
+// Custom UI enhancements
+.badge-tag {
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-weight: 600;
+}
+
+.badge-new-arrival {
+  background-color: #e2f0fd;
+  color: #0f62fe;
+}
+
+.badge-best-seller {
+  background-color: #fef3c7;
+  color: #d97706;
+}
+
+.badge-on-sale {
+  background-color: #fee2e2;
+  color: #dc2626;
+}
+
+.badge-trending {
+  background-color: #f3e8ff;
+  color: #7c3aed;
+}
+
+.badge-limited-stock {
+  background-color: #ffedd5;
+  color: #ea580c;
+}
+
+// Breadcrumb styling
+.breadcrumb-container {
+  padding: 12px 0;
+  font-size: 0.85rem;
+  color: #64748b;
+  
+  a {
+    color: #64748b;
+    text-decoration: none;
+    transition: color 0.2s;
+    
+    &:hover {
+      color: #c5a880;
+    }
+  }
+  
+  .active {
+    color: #0f172a;
+    font-weight: 500;
+  }
+}
+
+// Range input custom style
+.range-slider {
+  -webkit-appearance: none;
+  width: 100%;
+  height: 6px;
+  border-radius: 3px;
+  background: #e2e8f0;
+  outline: none;
+  
+  &::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    background: #c5a880;
+    cursor: pointer;
+    transition: background 0.15s ease-in-out;
+    
+    &:hover {
+      background: #b0936b;
+    }
+  }
+}
+
+// Logo and Social buttons in Footer
+.logo-text {
+  font-family: 'Cinzel', 'Playfair Display', serif;
+}
+
+.social-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background-color: rgba(255, 255, 255, 0.08);
+  color: #fff;
+  transition: all 0.25s ease;
+  
+  &:hover {
+    background-color: #c5a880;
+    color: #0f172a;
+    transform: translateY(-2px);
+  }
+}
+
+// Performance/image helper classes
+.object-fit-cover {
+  object-fit: cover !important;
+}
+.z-index-0 {
+  z-index: 0 !important;
+}
